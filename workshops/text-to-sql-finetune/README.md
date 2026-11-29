@@ -31,7 +31,7 @@ Each participant gets a URL and a login for a private JupyterLab when the webina
 
 1. Get this repo into the lab. Either way works:
    * Open a terminal in JupyterLab (**File > New > Terminal**) and run
-     `git clone https://github.com/becloudready/workshops.git`, or fork the repo first and clone your fork.
+     `git clone https://github.com/becloudready/workshops.git`, or fork the repo first and clone the fork.
    * Or download [`notebooks/text2sql_finetune.ipynb`](notebooks/text2sql_finetune.ipynb) and drag it into the JupyterLab file browser.
 2. Open `workshops/text-to-sql-finetune/notebooks/text2sql_finetune.ipynb`.
 3. Run the cells top to bottom with **Shift+Enter**, at the pace of the session.
