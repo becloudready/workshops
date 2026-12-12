@@ -21,6 +21,62 @@ Learning outcomes:
 
 The instructions in this chapter are technology agnostic. Pick one language and follow the matching notes in the Implementation Guidance section. To install MongoDB locally, see the MongoDB Community Server Quick Start appendix in Chapter 02.
 
+Understanding Key MongoDB Fundamentals
+--------------------------------------
+
+Before implementation, make sure these core concepts are clear:
+
+1. Database, Collection, Document
+
+   - A database contains collections.
+   - A collection contains documents.
+   - A document is a BSON object (JSON-like structure) with flexible fields.
+
+2. BSON and ObjectId
+
+   - MongoDB stores data as BSON (Binary JSON), which supports richer data types than plain JSON.
+   - Every document has a unique `_id` field by default, often stored as an `ObjectId`.
+
+3. Embedding vs Referencing
+
+   - Embed related data when it is read together often and the size stays manageable.
+   - Reference related data when it grows large, changes independently, or is reused across entities.
+
+4. Querying and Filtering
+
+   - MongoDB queries use field-based filters (e.g., branch code, status, date range).
+   - Good query design starts from API access patterns, not from data shape alone.
+
+5. Indexes and Performance
+
+   - Indexes speed up reads and sorts but increase write cost and storage use.
+   - Start with indexes for frequently filtered fields and unique business constraints.
+
+6. Consistency and Atomicity
+
+   - Single-document writes are atomic in MongoDB.
+   - Multi-document transactions are available when strict cross-document consistency is required.
+
+7. Replication and Availability
+
+   - Replica sets provide high availability through primary-secondary architecture.
+   - Applications write to primary and can read from primary or secondaries based on consistency needs.
+
+8. Aggregation Pipeline
+
+   - Aggregation processes data in stages (`$match`, `$group`, `$project`, etc.).
+   - It is used for analytics such as branch-wise transfer summaries and trend reports.
+
+9. Security Basics
+
+   - Never hard-code credentials in source code.
+   - Use least-privilege users, TLS-enabled connections, and environment-based configuration.
+
+10. Data Lifecycle and Operations
+
+   - Plan for backup/restore, schema evolution, and monitoring from day one.
+   - Keep naming, field conventions, and validation rules consistent across teams.
+
 Sample Prompts
 --------------
 
