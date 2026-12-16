@@ -60,6 +60,7 @@ This workshop is designed as a sequential path. Each chapter builds directly on 
 
 The `projects/` area contains weekend challenge material, optional take-home projects, and team submission folders.
 
+```text
 projects/
 ├── Friday_Weekend_Challenge/
 │   └── 01-notice-board-Friday_Weekend_Challenge/
@@ -85,7 +86,8 @@ projects/
 │       ├── scripts/
 │       └── terraform/
 └── StudentSubmissions/
-	└── (team folders such as Group1, Group2, Group3, Group4)
+    └── (team folders such as Group1, Group2, Group3, Group4)
+```
 
 ---
 
