@@ -5,7 +5,7 @@ How to prepare and run the workshop. Students never need this file.
 ## Before the session
 
 1. **Rehearse the whole notebook once on a real 1g.10gb MIG slice** (the lab students will get) and note the times of the baseline, training and second scoring. Adjust `MAX_STEPS`, `TRAIN_ROWS` and `EVAL_ROWS` in the config cell so the parts fit the agenda. Do not teach it untimed.
-2. Launch the labs with [labagent](https://github.com/becloudready/labagent): one H100 VM, seven MIG labs, one JupyterLab each.
+2. Launch the labs with [labagent](https://github.com/labagent-dev/labagent): one H100 VM, seven MIG labs, one JupyterLab each.
 
    ```bash
    labagent compute ssh-key-add --cloud all --name labagent        # one time
