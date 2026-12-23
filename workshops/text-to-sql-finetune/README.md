@@ -69,7 +69,7 @@ Your lab is removed after the session. Part 5 of the notebook downloads what you
 ## Run It Yourself Later
 
 * **On any NVIDIA GPU with about 10 GB or more:** run the same notebook in your own JupyterLab. The first cell installs `trl`, `peft` and `datasets` and uses the PyTorch that is already there.
-* **On a rented GPU:** [labagent](https://github.com/becloudready/labagent) launches the GPU and a JupyterLab on RunPod, Shadeform, Lambda or Nebius. See the [labagent docs](https://github.com/becloudready/labagent/tree/main/docs). It bills until you destroy it.
+* **On a rented GPU:** [labagent](https://github.com/labagent-dev/labagent) launches the GPU and a JupyterLab on RunPod, Shadeform, Lambda or Nebius. See the [labagent docs](https://github.com/labagent-dev/labagent/tree/main/docs). It bills until you destroy it.
 * The same code on a full H100 can use a bigger model: change `MODEL` in the config cell.
 
 Instructors: see [`instructor.md`](instructor.md).
